@@ -1,5 +1,115 @@
 [
  {
+  "id": "1385C",
+  "name": "Make It Good",
+  "slug": "1385c-make-it-good",
+  "status": "solved",
+  "status_label": "Solved",
+  "solved": true,
+  "eligible": true,
+  "rating": 1200,
+  "rating_source": "codeforces",
+  "cf_tags": [
+   "greedy"
+  ],
+  "topics": [
+   "greedy"
+  ],
+  "first_date": "2026-12-17",
+  "last_date": "2026-12-17",
+  "solved_date": "2026-12-17",
+  "solution_file": "CF Questions/1385C_Make_it_Good.cpp",
+  "solution_url": "https://github.com/zainkashifcs/comp-program-grind/blob/85a334e24df765a2178ee1b1a89bdaee46ee4380/CF%20Questions/1385C_Make_it_Good.cpp",
+  "post": null,
+  "page": "/problems/1385c-make-it-good/",
+  "link": "https://codeforces.com/problemset/problem/1385/C"
+ },
+ {
+  "id": "1352C",
+  "name": "K-th Not Divisible by n",
+  "slug": "1352c-k-th-not-divisible-by-n",
+  "status": "solved",
+  "status_label": "Solved",
+  "solved": true,
+  "eligible": true,
+  "rating": 1200,
+  "rating_source": "codeforces",
+  "cf_tags": [
+   "binary search",
+   "math"
+  ],
+  "topics": [
+   "binary-search",
+   "math"
+  ],
+  "first_date": "2026-12-17",
+  "last_date": "2026-12-17",
+  "solved_date": "2026-12-17",
+  "solution_file": "CF Questions/1352_C_Kth_not_div_by_n.cpp",
+  "solution_url": "https://github.com/zainkashifcs/comp-program-grind/blob/2cb5c71fb62a474cd5ff909c78861aa802461861/CF%20Questions/1352_C_Kth_not_div_by_n.cpp",
+  "post": null,
+  "page": "/problems/1352c-k-th-not-divisible-by-n/",
+  "link": "https://codeforces.com/problemset/problem/1352/C"
+ },
+ {
+  "id": "1343C",
+  "name": "Alternating Subsequence",
+  "slug": "1343c-alternating-subsequence",
+  "status": "solved",
+  "status_label": "Solved",
+  "solved": true,
+  "eligible": true,
+  "rating": 1200,
+  "rating_source": "codeforces",
+  "cf_tags": [
+   "dp",
+   "greedy",
+   "two pointers"
+  ],
+  "topics": [
+   "dp",
+   "greedy",
+   "two-pointers"
+  ],
+  "first_date": "2026-12-10",
+  "last_date": "2026-12-10",
+  "solved_date": "2026-12-10",
+  "solution_file": "CF Questions/1343_C_Alternating_Subsequence.cpp",
+  "solution_url": "https://github.com/zainkashifcs/comp-program-grind/blob/62e824bf2d6a4e7d7f3bfc5fb67cc033dce5207c/CF%20Questions/1343_C_Alternating_Subsequence.cpp",
+  "post": null,
+  "page": "/problems/1343c-alternating-subsequence/",
+  "link": "https://codeforces.com/problemset/problem/1343/C"
+ },
+ {
+  "id": "1409B",
+  "name": "Minimum Product",
+  "slug": "1409b-minimum-product",
+  "status": "help",
+  "status_label": "Solved with help",
+  "solved": true,
+  "eligible": false,
+  "rating": 1100,
+  "rating_source": "codeforces",
+  "cf_tags": [
+   "brute force",
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "brute-force",
+   "greedy",
+   "math"
+  ],
+  "first_date": "2026-12-09",
+  "last_date": "2026-12-09",
+  "solved_date": null,
+  "solution_file": "CF Questions/1409B_Minimum_Product.cpp",
+  "solution_url": "https://github.com/zainkashifcs/comp-program-grind/blob/d2467d61b08314c3bfe4d3a4d760c71052e52ec0/CF%20Questions/1409B_Minimum_Product.cpp",
+  "post": null,
+  "page": "/problems/1409b-minimum-product/",
+  "link": "https://codeforces.com/problemset/problem/1409/B"
+ },
+ {
   "id": "492B",
   "name": "Vanya and Lanterns",
   "slug": "492b-vanya-and-lanterns",
@@ -32,6 +142,31 @@
   "link": "https://codeforces.com/problemset/problem/492/B"
  },
  {
+  "id": "2188B",
+  "name": "Seats",
+  "slug": "2188b-seats",
+  "status": "solved",
+  "status_label": "Solved",
+  "solved": true,
+  "eligible": true,
+  "rating": 1000,
+  "rating_source": "codeforces",
+  "cf_tags": [
+   "greedy"
+  ],
+  "topics": [
+   "greedy"
+  ],
+  "first_date": "2026-11-24",
+  "last_date": "2026-11-24",
+  "solved_date": "2026-11-24",
+  "solution_file": "CF Questions/2188_B_Seats",
+  "solution_url": "https://github.com/zainkashifcs/comp-program-grind/blob/c97a95c7293316c6c68398d07a17d635289b8c95/CF%20Questions/2188_B_Seats",
+  "post": null,
+  "page": "/problems/2188b-seats/",
+  "link": "https://codeforces.com/problemset/problem/2188/B"
+ },
+ {
   "id": "433B",
   "name": "Kuriyama Mirai's Stones",
   "slug": "433b-kuriyama-mirai-s-stones",
@@ -52,38 +187,13 @@
    "sorting"
   ],
   "first_date": "2026-11-22",
-  "last_date": "2026-11-24",
-  "solved_date": "2026-11-24",
-  "solution_file": "CF Questions/433_B_Kuriyama_Mirai_Stones.cpp",
-  "solution_url": "https://github.com/zainkashifcs/comp-program-grind/blob/7523112498c750902a8eef15fe08ef4b49a92374/CF%20Questions/433_B_Kuriyama_Mirai_Stones.cpp",
+  "last_date": "2026-11-22",
+  "solved_date": null,
+  "solution_file": "CF Questions/433_B_Kuriyama_Mirai_Stones",
+  "solution_url": "https://github.com/zainkashifcs/comp-program-grind/blob/cedf0af1a3f2ad5f0e4e502da24523d7941b673d/CF%20Questions/433_B_Kuriyama_Mirai_Stones",
   "post": null,
   "page": "/problems/433b-kuriyama-mirai-s-stones/",
   "link": "https://codeforces.com/problemset/problem/433/B"
- },
- {
-  "id": "2188B",
-  "name": "Seats",
-  "slug": "2188b-seats",
-  "status": "solved",
-  "status_label": "Solved",
-  "solved": true,
-  "eligible": true,
-  "rating": 1000,
-  "rating_source": "codeforces",
-  "cf_tags": [
-   "greedy"
-  ],
-  "topics": [
-   "greedy"
-  ],
-  "first_date": "2026-11-24",
-  "last_date": "2026-11-24",
-  "solved_date": "2026-11-24",
-  "solution_file": "CF Questions/2188_B_Seats",
-  "solution_url": "https://github.com/zainkashifcs/comp-program-grind/blob/d7d7d702e52ade087f9cb081a505c7c2d5927cb0/CF%20Questions/2188_B_Seats",
-  "post": null,
-  "page": "/problems/2188b-seats/",
-  "link": "https://codeforces.com/problemset/problem/2188/B"
  },
  {
   "id": "474B",
@@ -107,7 +217,7 @@
   "last_date": "2026-11-21",
   "solved_date": "2026-11-21",
   "solution_file": "CF Questions/474_B_Worms.cpp",
-  "solution_url": "https://github.com/zainkashifcs/comp-program-grind/blob/9769cd76a4fbcd5bfb7d4821098d7e5ba5a51d40/CF%20Questions/474_B_Worms.cpp",
+  "solution_url": "https://github.com/zainkashifcs/comp-program-grind/blob/fa71c716008b17e535604e81e7d597adde5dd58d/CF%20Questions/474_B_Worms.cpp",
   "post": null,
   "page": "/problems/474b-worms/",
   "link": "https://codeforces.com/problemset/problem/474/B"

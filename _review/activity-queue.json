@@ -1,1 +1,73 @@
-[]
+[
+  {
+    "commit": "005ab00",
+    "date": "2026-11-24",
+    "message": "redo CF 433B kuriyama stones (independent, prefix sums)",
+    "problem": "433B",
+    "reason": "message says 'redo' but no file for 433B changed in this commit",
+    "files": []
+  },
+  {
+    "commit": "fe08f32",
+    "date": "2026-12-08",
+    "message": "CF 1374C Move Brackets (greedy), 1366A Shovels and Swords (binary search on answer)",
+    "problem": "1374C",
+    "reason": "no verb",
+    "files": [
+      "CF Questions/1374_C_Move_Brackets.cpp"
+    ]
+  },
+  {
+    "commit": "fe08f32",
+    "date": "2026-12-08",
+    "message": "CF 1374C Move Brackets (greedy), 1366A Shovels and Swords (binary search on answer)",
+    "problem": "1366A",
+    "reason": "no verb",
+    "files": [
+      "CF Questions/1366_A_Shovels_And_Swords.cpp"
+    ]
+  },
+  {
+    "commit": "2ec6903",
+    "date": "2026-12-16",
+    "message": "Add recent C++ solutions",
+    "problem": null,
+    "reason": "message has a verb but no problem ID",
+    "files": [
+      "CF Questions/1360_C_Similar_Pairs.cpp",
+      "CF Questions/1520_B_Ordinary_Numbers.cpp"
+    ]
+  },
+  {
+    "commit": "c2974d7",
+    "date": null,
+    "message": null,
+    "problem": "433B",
+    "reason": "decision no longer matches any commit (history rewritten?)",
+    "files": []
+  },
+  {
+    "commit": "7523112",
+    "date": null,
+    "message": null,
+    "problem": "433B",
+    "reason": "decision no longer matches any commit (history rewritten?)",
+    "files": []
+  },
+  {
+    "commit": "4dd24c0",
+    "date": null,
+    "message": null,
+    "problem": "492B",
+    "reason": "decision no longer matches any commit (history rewritten?)",
+    "files": []
+  },
+  {
+    "commit": "d7d7d70",
+    "date": null,
+    "message": null,
+    "problem": "2188B",
+    "reason": "decision no longer matches any commit (history rewritten?)",
+    "files": []
+  }
+]

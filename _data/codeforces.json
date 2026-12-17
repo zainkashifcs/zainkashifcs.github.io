@@ -1,7 +1,7 @@
 {
  "status": "ok",
  "handle": "amaza1nn",
- "fetched": "2026-11-26",
+ "fetched": "2026-12-17",
  "rating": 385,
  "max_rating": 385,
  "rank": "newbie",
@@ -16,9 +16,18 @@
   }
  ],
  "accepted": [
+  "102951A",
   "112A",
   "116A",
+  "1343C",
+  "1352C",
+  "1360C",
+  "1366A",
+  "1374C",
+  "1385C",
   "1399A",
+  "1409B",
+  "1520B",
   "158A",
   "160A",
   "1703A",
@@ -55,28 +64,32 @@
   "791A",
   "977A"
  ],
- "accepted_count": 38,
+ "accepted_count": 47,
  "by_rating": {
-  "800": 24,
+  "800": 25,
   "900": 3,
-  "1000": 4,
-  "1100": 2,
-  "1200": 4,
+  "1000": 5,
+  "1100": 5,
+  "1200": 7,
   "1300": 1
  },
  "tags": {
   "implementation": 26,
-  "greedy": 11,
-  "strings": 9,
-  "sortings": 8,
-  "brute force": 5,
-  "math": 5,
+  "greedy": 17,
+  "strings": 10,
+  "math": 9,
+  "sortings": 9,
+  "brute force": 7,
+  "binary search": 5,
   "data structures": 4,
-  "binary search": 3,
-  "dp": 3,
+  "dp": 4,
   "*special": 1,
+  "constructive algorithms": 1,
   "geometry": 1,
-  "hashing": 1
+  "graph matchings": 1,
+  "hashing": 1,
+  "number theory": 1,
+  "two pointers": 1
  },
  "spark": "0,58"
 }

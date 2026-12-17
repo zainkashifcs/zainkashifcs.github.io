@@ -1,9 +1,18 @@
 [
  {
+  "month": "2026-12",
+  "solved": [
+   "1343C",
+   "1352C",
+   "1385C"
+  ],
+  "attempted": [],
+  "active_days": 3
+ },
+ {
   "month": "2026-11",
   "solved": [
    "2188B",
-   "433B",
    "474B"
   ],
   "attempted": [],

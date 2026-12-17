@@ -14,12 +14,45 @@
    "implementation"
   ]
  },
+ "1343C": {
+  "name": "Alternating Subsequence",
+  "rating": 1200,
+  "tags": [
+   "dp",
+   "greedy",
+   "two pointers"
+  ]
+ },
+ "1352C": {
+  "name": "K-th Not Divisible by n",
+  "rating": 1200,
+  "tags": [
+   "binary search",
+   "math"
+  ]
+ },
+ "1385C": {
+  "name": "Make It Good",
+  "rating": 1200,
+  "tags": [
+   "greedy"
+  ]
+ },
  "1399A": {
   "name": "Remove Smallest",
   "rating": 800,
   "tags": [
    "greedy",
    "sortings"
+  ]
+ },
+ "1409B": {
+  "name": "Minimum Product",
+  "rating": 1100,
+  "tags": [
+   "brute force",
+   "greedy",
+   "math"
   ]
  },
  "158A": {

@@ -396,39 +396,93 @@
     "reason": "edit"
   },
   {
-    "commit": "295d074",
+    "commit": "77f4286",
     "problem": "1A",
     "file": "CF Questions/1_A_Theatre_Square.cpp",
     "reason": "edit (no verb)"
   },
   {
-    "commit": "9769cd7",
+    "commit": "fa71c71",
     "problem": null,
     "file": "CF Questions/Associative_Array.cpp",
     "reason": "new file not mentioned in the message"
   },
   {
-    "commit": "9769cd7",
+    "commit": "fa71c71",
     "problem": null,
     "file": "CF Questions/CSES_1620_Factory_Machines.cpp",
     "reason": "new file not mentioned in the message"
   },
   {
-    "commit": "f5b439d",
+    "commit": "54d5308",
     "problem": "474B",
     "file": "CF Questions/474_B_Worms.cpp",
     "reason": "edit (no verb)"
   },
   {
-    "commit": "f5b439d",
+    "commit": "54d5308",
     "problem": null,
     "file": "CF Questions/Associative_Array.cpp",
     "reason": "edit"
   },
   {
-    "commit": "f5b439d",
+    "commit": "54d5308",
     "problem": null,
     "file": "CF Questions/CSES_1620_Factory_Machines.cpp",
+    "reason": "edit"
+  },
+  {
+    "commit": "005ab00",
+    "problem": "433B",
+    "file": "CF Questions/433_B_Kuriyama_Mirai_Stones.cpp",
+    "reason": "renamed from CF Questions/433_B_Kuriyama_Mirai_Stones"
+  },
+  {
+    "commit": "47c464d",
+    "problem": "492B",
+    "file": "CF Questions/492B_Vanya_And_Lanterns",
+    "reason": "deleted"
+  },
+  {
+    "commit": "302a297",
+    "problem": null,
+    "file": "CF Questions/102951_A_Maximum_Distance.cpp",
+    "reason": "new file not mentioned in the message"
+  },
+  {
+    "commit": "3e3791b",
+    "problem": null,
+    "file": "CF Questions/USACO_Diamond_Collector_Bronze.cpp",
+    "reason": "new file not mentioned in the message"
+  },
+  {
+    "commit": "e548a5e",
+    "problem": null,
+    "file": "CF Questions/Blocks.cpp",
+    "reason": "new file not mentioned in the message"
+  },
+  {
+    "commit": "2ec6903",
+    "problem": "1360C",
+    "file": "CF Questions/1360_C_Similar_Pairs.cpp",
+    "reason": "new file not mentioned in the message"
+  },
+  {
+    "commit": "2ec6903",
+    "problem": "1520B",
+    "file": "CF Questions/1520_B_Ordinary_Numbers.cpp",
+    "reason": "new file not mentioned in the message"
+  },
+  {
+    "commit": "2ec6903",
+    "problem": null,
+    "file": "CF Questions/USACO_Diamond_Collector_Bronze.cpp",
+    "reason": "edit"
+  },
+  {
+    "commit": "2cb5c71",
+    "problem": "2188B",
+    "file": "CF Questions/2188_B_Seats",
     "reason": "edit"
   }
 ]
