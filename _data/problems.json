@@ -52,6 +52,64 @@
   "link": "https://codeforces.com/problemset/problem/1352/C"
  },
  {
+  "id": "1520B",
+  "name": "Ordinary Numbers",
+  "slug": "1520b-ordinary-numbers",
+  "status": "solved",
+  "status_label": "Solved",
+  "solved": true,
+  "eligible": true,
+  "rating": 800,
+  "rating_source": "codeforces",
+  "cf_tags": [
+   "brute force",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "brute-force",
+   "math",
+   "number-theory"
+  ],
+  "first_date": "2026-12-16",
+  "last_date": "2026-12-16",
+  "solved_date": "2026-12-16",
+  "solution_file": "CF Questions/1520_B_Ordinary_Numbers.cpp",
+  "solution_url": "https://github.com/zainkashifcs/comp-program-grind/blob/2ec6903b6922a11c60f4aa1912106812d73b4d67/CF%20Questions/1520_B_Ordinary_Numbers.cpp",
+  "post": null,
+  "page": "/problems/1520b-ordinary-numbers/",
+  "link": "https://codeforces.com/problemset/problem/1520/B"
+ },
+ {
+  "id": "1360C",
+  "name": "Similar Pairs",
+  "slug": "1360c-similar-pairs",
+  "status": "solved",
+  "status_label": "Solved",
+  "solved": true,
+  "eligible": true,
+  "rating": 1100,
+  "rating_source": "codeforces",
+  "cf_tags": [
+   "constructive algorithms",
+   "graph matchings",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "greedy",
+   "sorting"
+  ],
+  "first_date": "2026-12-16",
+  "last_date": "2026-12-16",
+  "solved_date": "2026-12-16",
+  "solution_file": "CF Questions/1360_C_Similar_Pairs.cpp",
+  "solution_url": "https://github.com/zainkashifcs/comp-program-grind/blob/2ec6903b6922a11c60f4aa1912106812d73b4d67/CF%20Questions/1360_C_Similar_Pairs.cpp",
+  "post": null,
+  "page": "/problems/1360c-similar-pairs/",
+  "link": "https://codeforces.com/problemset/problem/1360/C"
+ },
+ {
   "id": "1343C",
   "name": "Alternating Subsequence",
   "slug": "1343c-alternating-subsequence",
@@ -110,6 +168,62 @@
   "link": "https://codeforces.com/problemset/problem/1409/B"
  },
  {
+  "id": "1374C",
+  "name": "Move Brackets",
+  "slug": "1374c-move-brackets",
+  "status": "help",
+  "status_label": "Solved with help",
+  "solved": true,
+  "eligible": false,
+  "rating": 1000,
+  "rating_source": "codeforces",
+  "cf_tags": [
+   "greedy",
+   "strings"
+  ],
+  "topics": [
+   "greedy",
+   "strings"
+  ],
+  "first_date": "2026-12-08",
+  "last_date": "2026-12-08",
+  "solved_date": null,
+  "solution_file": "CF Questions/1374_C_Move_Brackets.cpp",
+  "solution_url": "https://github.com/zainkashifcs/comp-program-grind/blob/fe08f3285e129079d8dede66d00890887bec3c05/CF%20Questions/1374_C_Move_Brackets.cpp",
+  "post": null,
+  "page": "/problems/1374c-move-brackets/",
+  "link": "https://codeforces.com/problemset/problem/1374/C"
+ },
+ {
+  "id": "1366A",
+  "name": "Shovels and Swords",
+  "slug": "1366a-shovels-and-swords",
+  "status": "help",
+  "status_label": "Solved with help",
+  "solved": true,
+  "eligible": false,
+  "rating": 1100,
+  "rating_source": "codeforces",
+  "cf_tags": [
+   "binary search",
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "binary-search",
+   "greedy",
+   "math"
+  ],
+  "first_date": "2026-12-08",
+  "last_date": "2026-12-08",
+  "solved_date": null,
+  "solution_file": "CF Questions/1366_A_Shovels_And_Swords.cpp",
+  "solution_url": "https://github.com/zainkashifcs/comp-program-grind/blob/fe08f3285e129079d8dede66d00890887bec3c05/CF%20Questions/1366_A_Shovels_And_Swords.cpp",
+  "post": null,
+  "page": "/problems/1366a-shovels-and-swords/",
+  "link": "https://codeforces.com/problemset/problem/1366/A"
+ },
+ {
   "id": "492B",
   "name": "Vanya and Lanterns",
   "slug": "492b-vanya-and-lanterns",
@@ -142,6 +256,35 @@
   "link": "https://codeforces.com/problemset/problem/492/B"
  },
  {
+  "id": "433B",
+  "name": "Kuriyama Mirai's Stones",
+  "slug": "433b-kuriyama-mirai-s-stones",
+  "status": "help",
+  "status_label": "Solved with help",
+  "solved": true,
+  "eligible": false,
+  "rating": 1200,
+  "rating_source": "codeforces",
+  "cf_tags": [
+   "dp",
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "dp",
+   "implementation",
+   "sorting"
+  ],
+  "first_date": "2026-11-22",
+  "last_date": "2026-11-24",
+  "solved_date": "2026-11-24",
+  "solution_file": "CF Questions/433_B_Kuriyama_Mirai_Stones.cpp",
+  "solution_url": "https://github.com/zainkashifcs/comp-program-grind/blob/005ab00eda80c0c926a990b6e203fd26dd7ed858/CF%20Questions/433_B_Kuriyama_Mirai_Stones.cpp",
+  "post": null,
+  "page": "/problems/433b-kuriyama-mirai-s-stones/",
+  "link": "https://codeforces.com/problemset/problem/433/B"
+ },
+ {
   "id": "2188B",
   "name": "Seats",
   "slug": "2188b-seats",
@@ -165,35 +308,6 @@
   "post": null,
   "page": "/problems/2188b-seats/",
   "link": "https://codeforces.com/problemset/problem/2188/B"
- },
- {
-  "id": "433B",
-  "name": "Kuriyama Mirai's Stones",
-  "slug": "433b-kuriyama-mirai-s-stones",
-  "status": "help",
-  "status_label": "Solved with help",
-  "solved": true,
-  "eligible": false,
-  "rating": 1200,
-  "rating_source": "codeforces",
-  "cf_tags": [
-   "dp",
-   "implementation",
-   "sortings"
-  ],
-  "topics": [
-   "dp",
-   "implementation",
-   "sorting"
-  ],
-  "first_date": "2026-11-22",
-  "last_date": "2026-11-22",
-  "solved_date": null,
-  "solution_file": "CF Questions/433_B_Kuriyama_Mirai_Stones",
-  "solution_url": "https://github.com/zainkashifcs/comp-program-grind/blob/cedf0af1a3f2ad5f0e4e502da24523d7941b673d/CF%20Questions/433_B_Kuriyama_Mirai_Stones",
-  "post": null,
-  "page": "/problems/433b-kuriyama-mirai-s-stones/",
-  "link": "https://codeforces.com/problemset/problem/433/B"
  },
  {
   "id": "474B",

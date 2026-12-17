@@ -432,12 +432,6 @@
     "reason": "edit"
   },
   {
-    "commit": "005ab00",
-    "problem": "433B",
-    "file": "CF Questions/433_B_Kuriyama_Mirai_Stones.cpp",
-    "reason": "renamed from CF Questions/433_B_Kuriyama_Mirai_Stones"
-  },
-  {
     "commit": "47c464d",
     "problem": "492B",
     "file": "CF Questions/492B_Vanya_And_Lanterns",
@@ -459,18 +453,6 @@
     "commit": "e548a5e",
     "problem": null,
     "file": "CF Questions/Blocks.cpp",
-    "reason": "new file not mentioned in the message"
-  },
-  {
-    "commit": "2ec6903",
-    "problem": "1360C",
-    "file": "CF Questions/1360_C_Similar_Pairs.cpp",
-    "reason": "new file not mentioned in the message"
-  },
-  {
-    "commit": "2ec6903",
-    "problem": "1520B",
-    "file": "CF Questions/1520_B_Ordinary_Numbers.cpp",
     "reason": "new file not mentioned in the message"
   },
   {

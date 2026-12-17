@@ -25,8 +25,10 @@
     "977A",
     "1343C",
     "1352C",
+    "1360C",
     "1385C",
     "1399A",
+    "1520B",
     "1703A",
     "1742A",
     "1790D",
@@ -63,8 +65,10 @@
     "977A",
     "1343C",
     "1352C",
+    "1360C",
     "1385C",
     "1399A",
+    "1520B",
     "1703A",
     "1742A",
     "1790D",
@@ -77,6 +81,8 @@
     "158A",
     "433B",
     "492B",
+    "1366A",
+    "1374C",
     "1409B"
   ],
   "assisted_attempts": [
@@ -85,15 +91,16 @@
   "redos": [
     "69A",
     "339A",
+    "433B",
     "492B",
     "2275B"
   ],
   "practice_unverified": [
     "1791D"
   ],
-  "distinct_problems": 41,
-  "verified_entries": 45,
-  "active_days": 23,
+  "distinct_problems": 45,
+  "verified_entries": 50,
+  "active_days": 25,
   "first_day": "2026-09-29",
   "longest_streak": {
     "days": 10,

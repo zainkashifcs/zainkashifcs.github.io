@@ -823,7 +823,7 @@
     "note": "assisted, prefix sums",
     "rating": 1200,
     "display": true,
-    "decided_by": "rule",
+    "decided_by": "zain",
     "rating_source": "solution header",
     "title": "Kuriyama Mirai's Stones",
     "post": null,
@@ -844,12 +844,33 @@
     "note": "assisted, sorting + edge cases",
     "rating": 1200,
     "display": true,
-    "decided_by": "rule",
+    "decided_by": "zain",
     "rating_source": "solution header",
     "title": "Vanya and Lanterns",
     "post": "/posts/492b-vanya-and-lanterns/",
     "source_url": "https://github.com/zainkashifcs/comp-program-grind/blob/2869e35b2e8afbb2c1353d3c1a9e4116f8f8aca6/CF%20Questions/492B_Vanya_And_Lanterns",
     "seq": 41
+  },
+  {
+    "key": "005ab00:433B:redo",
+    "date": "2026-11-24",
+    "commit": "005ab00eda80c0c926a990b6e203fd26dd7ed858",
+    "short": "005ab00",
+    "evidence_commit": "005ab00eda80c0c926a990b6e203fd26dd7ed858",
+    "problem": "433B",
+    "type": "redo",
+    "assisted": false,
+    "verification": "file",
+    "file": "CF Questions/433_B_Kuriyama_Mirai_Stones.cpp",
+    "note": "independent, prefix sums",
+    "rating": 1200,
+    "display": true,
+    "decided_by": "zain",
+    "rating_source": "solution header",
+    "title": "Kuriyama Mirai's Stones",
+    "post": null,
+    "source_url": "https://github.com/zainkashifcs/comp-program-grind/blob/005ab00eda80c0c926a990b6e203fd26dd7ed858/CF%20Questions/433_B_Kuriyama_Mirai_Stones.cpp",
+    "seq": 42
   },
   {
     "key": "47c464d:492B:redo",
@@ -870,7 +891,7 @@
     "title": "Vanya and Lanterns",
     "post": "/posts/492b-vanya-and-lanterns/",
     "source_url": "https://github.com/zainkashifcs/comp-program-grind/blob/47c464d0730ab7f0a504f7be0397810a2c578c0d/CF%20Questions/492B_Vanya_And_Lanterns.cpp",
-    "seq": 42
+    "seq": 43
   },
   {
     "key": "c97a95c:2188B:solved",
@@ -886,11 +907,11 @@
     "note": "independent, greedy gap counting",
     "rating": null,
     "display": true,
-    "decided_by": "rule",
+    "decided_by": "zain",
     "title": "Seats",
     "post": null,
     "source_url": "https://github.com/zainkashifcs/comp-program-grind/blob/c97a95c7293316c6c68398d07a17d635289b8c95/CF%20Questions/2188_B_Seats",
-    "seq": 43
+    "seq": 44
   },
   {
     "key": "site:492B:published",
@@ -910,7 +931,47 @@
     "post": "/posts/492b-vanya-and-lanterns/",
     "title": "Vanya and Lanterns",
     "source_url": null,
-    "seq": 44
+    "seq": 45
+  },
+  {
+    "key": "fe08f32:1366A:solved",
+    "date": "2026-12-08",
+    "commit": "fe08f3285e129079d8dede66d00890887bec3c05",
+    "short": "fe08f32",
+    "evidence_commit": "fe08f3285e129079d8dede66d00890887bec3c05",
+    "problem": "1366A",
+    "type": "solved",
+    "assisted": true,
+    "verification": "file",
+    "file": "CF Questions/1366_A_Shovels_And_Swords.cpp",
+    "note": "binary search on the answer",
+    "rating": null,
+    "display": true,
+    "decided_by": "zain",
+    "title": "Shovels and Swords",
+    "post": null,
+    "source_url": "https://github.com/zainkashifcs/comp-program-grind/blob/fe08f3285e129079d8dede66d00890887bec3c05/CF%20Questions/1366_A_Shovels_And_Swords.cpp",
+    "seq": 46
+  },
+  {
+    "key": "fe08f32:1374C:solved",
+    "date": "2026-12-08",
+    "commit": "fe08f3285e129079d8dede66d00890887bec3c05",
+    "short": "fe08f32",
+    "evidence_commit": "fe08f3285e129079d8dede66d00890887bec3c05",
+    "problem": "1374C",
+    "type": "solved",
+    "assisted": true,
+    "verification": "file",
+    "file": "CF Questions/1374_C_Move_Brackets.cpp",
+    "note": "greedy",
+    "rating": null,
+    "display": true,
+    "decided_by": "zain",
+    "title": "Move Brackets",
+    "post": null,
+    "source_url": "https://github.com/zainkashifcs/comp-program-grind/blob/fe08f3285e129079d8dede66d00890887bec3c05/CF%20Questions/1374_C_Move_Brackets.cpp",
+    "seq": 47
   },
   {
     "key": "d2467d6:1409B:solved",
@@ -930,7 +991,7 @@
     "title": "Minimum Product",
     "post": null,
     "source_url": "https://github.com/zainkashifcs/comp-program-grind/blob/d2467d61b08314c3bfe4d3a4d760c71052e52ec0/CF%20Questions/1409B_Minimum_Product.cpp",
-    "seq": 45
+    "seq": 48
   },
   {
     "key": "62e824b:1343C:solved",
@@ -950,7 +1011,47 @@
     "title": "Alternating Subsequence",
     "post": null,
     "source_url": "https://github.com/zainkashifcs/comp-program-grind/blob/62e824bf2d6a4e7d7f3bfc5fb67cc033dce5207c/CF%20Questions/1343_C_Alternating_Subsequence.cpp",
-    "seq": 46
+    "seq": 49
+  },
+  {
+    "key": "2ec6903:1360C:solved",
+    "date": "2026-12-16",
+    "commit": "2ec6903b6922a11c60f4aa1912106812d73b4d67",
+    "short": "2ec6903",
+    "evidence_commit": "2ec6903b6922a11c60f4aa1912106812d73b4d67",
+    "problem": "1360C",
+    "type": "solved",
+    "assisted": false,
+    "verification": "file",
+    "file": "CF Questions/1360_C_Similar_Pairs.cpp",
+    "note": "greedy parity",
+    "rating": null,
+    "display": true,
+    "decided_by": "zain",
+    "title": "Similar Pairs",
+    "post": null,
+    "source_url": "https://github.com/zainkashifcs/comp-program-grind/blob/2ec6903b6922a11c60f4aa1912106812d73b4d67/CF%20Questions/1360_C_Similar_Pairs.cpp",
+    "seq": 50
+  },
+  {
+    "key": "2ec6903:1520B:solved",
+    "date": "2026-12-16",
+    "commit": "2ec6903b6922a11c60f4aa1912106812d73b4d67",
+    "short": "2ec6903",
+    "evidence_commit": "2ec6903b6922a11c60f4aa1912106812d73b4d67",
+    "problem": "1520B",
+    "type": "solved",
+    "assisted": false,
+    "verification": "file",
+    "file": "CF Questions/1520_B_Ordinary_Numbers.cpp",
+    "note": "constructive enumeration",
+    "rating": null,
+    "display": true,
+    "decided_by": "zain",
+    "title": "Ordinary Numbers",
+    "post": null,
+    "source_url": "https://github.com/zainkashifcs/comp-program-grind/blob/2ec6903b6922a11c60f4aa1912106812d73b4d67/CF%20Questions/1520_B_Ordinary_Numbers.cpp",
+    "seq": 51
   },
   {
     "key": "2cb5c71:1352C:solved",
@@ -970,7 +1071,7 @@
     "title": "K-th Not Divisible by n",
     "post": null,
     "source_url": "https://github.com/zainkashifcs/comp-program-grind/blob/2cb5c71fb62a474cd5ff909c78861aa802461861/CF%20Questions/1352_C_Kth_not_div_by_n.cpp",
-    "seq": 47
+    "seq": 52
   },
   {
     "key": "85a334e:1385C:solved",
@@ -990,6 +1091,6 @@
     "title": "Make It Good",
     "post": null,
     "source_url": "https://github.com/zainkashifcs/comp-program-grind/blob/85a334e24df765a2178ee1b1a89bdaee46ee4380/CF%20Questions/1385C_Make_it_Good.cpp",
-    "seq": 48
+    "seq": 53
   }
 ]

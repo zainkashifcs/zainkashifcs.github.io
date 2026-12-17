@@ -31,6 +31,33 @@
    "math"
   ]
  },
+ "1360C": {
+  "name": "Similar Pairs",
+  "rating": 1100,
+  "tags": [
+   "constructive algorithms",
+   "graph matchings",
+   "greedy",
+   "sortings"
+  ]
+ },
+ "1366A": {
+  "name": "Shovels and Swords",
+  "rating": 1100,
+  "tags": [
+   "binary search",
+   "greedy",
+   "math"
+  ]
+ },
+ "1374C": {
+  "name": "Move Brackets",
+  "rating": 1000,
+  "tags": [
+   "greedy",
+   "strings"
+  ]
+ },
  "1385C": {
   "name": "Make It Good",
   "rating": 1200,
@@ -53,6 +80,15 @@
    "brute force",
    "greedy",
    "math"
+  ]
+ },
+ "1520B": {
+  "name": "Ordinary Numbers",
+  "rating": 800,
+  "tags": [
+   "brute force",
+   "math",
+   "number theory"
   ]
  },
  "158A": {
