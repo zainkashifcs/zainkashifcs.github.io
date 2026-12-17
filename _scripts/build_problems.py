@@ -215,7 +215,11 @@ def build(fetch=False, solutions=None):
         body = f.read_text(encoding="utf-8").split("---\n", 2)[2] if f.exists() else ""  # kept when no solutions path is given
         if solutions:
             cpp = solution_file(solutions, p["id"])
-            body = page_body(p, cpp.read_text(encoding="utf-8")) if cpp else ""
+            try:
+                body = page_body(p, cpp.read_text(encoding="utf-8")) if cpp else ""
+            except (UnicodeDecodeError, OSError) as e:  # one unreadable file must not sink the whole archive
+                warnings.append(f"{p['id']}: {cpp.name} could not be read ({e.__class__.__name__}); page left without code")
+                body = ""
         text = head + body
         if not f.exists() or f.read_text(encoding="utf-8") != text:
             f.write_text(text, encoding="utf-8", newline="\n")

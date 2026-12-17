@@ -91,6 +91,19 @@ def file_pid(path):
     return m[1] + m[2] if m else None
 
 
+def is_solution(path):
+    """Whether a touched path holds a solution: a C++ source file, or an extensionless file whose name
+    carries a problem ID (some solutions are committed with the extension left off).
+
+    shortcut: an extension other than .cpp is treated as not-a-solution, which is what keeps compiled
+    binaries out (791A.Bear sits next to 791A.Bear.cpp); revisit if solutions ever gain .cc/.cxx names.
+
+    >>> [is_solution(p) for p in ["CF Questions/2188_B_Seats", "a.cpp", "README.md", "CF Questions/791A.Bear"]]
+    [True, True, False, False]
+    """
+    return path.endswith(".cpp") or (file_pid(path) is not None and not Path(path).suffix)
+
+
 def git(repo, *args):
     return subprocess.run(["git", "-C", str(repo), *args], capture_output=True, text=True, encoding="utf-8", check=True).stdout
 
@@ -143,8 +156,10 @@ def match_file(pid, words, files, taken):
     'watermelon.cpp'
     >>> match_file("791A", {"bear", "big", "brother"}, [("A", "CF Questions/Bears_Again.cpp", None)], set()) is None
     True
+    >>> match_file("2188B", {"seats"}, [("A", "CF Questions/2188_B_Seats", None)], set())
+    'CF Questions/2188_B_Seats'
     """
-    cands = [p for s, p, _ in files if s in "AM" and p.endswith(".cpp") and p not in taken]
+    cands = [p for s, p, _ in files if s in "AM" and is_solution(p) and p not in taken]
     for p in cands:
         if file_pid(p) == pid:
             return p
@@ -186,7 +201,7 @@ def classify(repo, decisions):
         words = {w.lower() for w in re.findall(r"[A-Za-z]+", re.sub(r"\([^)]*\)", " ", c["message"]))}
         assisted = bool(ASSISTED.search(c["message"]))
         taken = set()
-        problem_files = [(s, p) for s, p, _ in c["files"] if s in "AM" and p.endswith(".cpp") and file_pid(p)]
+        problem_files = [(s, p) for s, p, _ in c["files"] if s in "AM" and file_pid(p)]
         if not mentions and VERB.search(c["message"]) and problem_files:
             d = decided(c, None)
             if d:
@@ -216,7 +231,7 @@ def classify(repo, decisions):
             else:
                 record(c, pid, verb, path, assisted, "file", note, rating)
         for s, p, old in c["files"]:
-            if p in taken or not p.endswith(".cpp"):
+            if p in taken or not is_solution(p):
                 continue
             why = {"A": "new file not mentioned in the message", "M": "edit", "D": "deleted", "R": f"renamed from {old}", "C": "copied"}.get(s, s)
             ignored.append(dict(commit=c["short"], problem=file_pid(p), file=p, reason=why))
@@ -327,7 +342,7 @@ def main(argv=None):
     decisions = json.loads((SITE / "_review" / "activity-decisions.json").read_text(encoding="utf-8"))
     entries, queue, unverified, ignored = classify(repo, decisions)
     head = git(repo, "rev-parse", "HEAD").strip()
-    current = {file_pid(p): p for p in git(repo, "ls-tree", "-r", "--name-only", "HEAD").splitlines() if p.endswith(".cpp") and file_pid(p)}
+    current = {file_pid(p): p for p in git(repo, "ls-tree", "-r", "--name-only", "HEAD").splitlines() if file_pid(p)}
     for e in entries:  # ratings and dates may also come from the problem's current file header
         hdr = header_fields(repo, head, current[e["problem"]]) if e["problem"] in current else {}
         if not e["rating"] and hdr.get("rating", "").isdigit():

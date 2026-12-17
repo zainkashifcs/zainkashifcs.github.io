@@ -25,7 +25,7 @@ sys.path.insert(0, str(SITE))
 sys.path.insert(0, str(SITE / "_scripts"))
 from check_data import question_errors  # noqa: E402
 from make_post import parse  # noqa: E402
-from sync_activity import file_pid, git  # noqa: E402
+from sync_activity import file_pid, git, is_solution  # noqa: E402
 
 norm = lambda s: " ".join(str(s).split())
 
@@ -77,7 +77,7 @@ def solution_file(solutions, pid):
     """The problem's current solution file: by filename ID, else the file the activity data recorded."""
     tree = git(solutions, "ls-tree", "-r", "--name-only", "HEAD").splitlines()
     for p in tree:
-        if p.endswith(".cpp") and file_pid(p) == pid:
+        if is_solution(p) and file_pid(p) == pid:
             return Path(solutions) / p
     acts = json.loads((SITE / "_data/activity.json").read_text(encoding="utf-8"))
     for e in acts:
@@ -85,7 +85,7 @@ def solution_file(solutions, pid):
             return Path(solutions) / e["file"]
     for e in acts:  # the recorded file was moved later (e.g. into "CF Questions/"): same file name, new folder
         if e["problem"] == pid and e.get("file"):
-            moved = [p for p in tree if p.endswith(".cpp") and Path(p).name == Path(e["file"]).name]
+            moved = [p for p in tree if is_solution(p) and Path(p).name == Path(e["file"]).name]
             if len(moved) == 1:
                 return Path(solutions) / moved[0]
     return None
