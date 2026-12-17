@@ -466,5 +466,11 @@
     "problem": "2188B",
     "file": "CF Questions/2188_B_Seats",
     "reason": "edit"
+  },
+  {
+    "commit": "c511575",
+    "problem": "2188B",
+    "file": "CF Questions/2188_B_Seats.cpp",
+    "reason": "renamed from CF Questions/2188_B_Seats"
   }
 ]
