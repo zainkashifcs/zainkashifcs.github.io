@@ -186,6 +186,12 @@ def classify(repo, decisions):
                 return d
         return None
 
+    def decided_all(c, pid):
+        """Every decision for this commit and problem: one commit can add solutions for several problems."""
+        out = [d for d in decisions if c["full"].startswith(d["commit"]) and d.get("problem") == pid and d["action"] != "milestone"]
+        used.update(id(d) for d in out)
+        return out
+
     def record(c, pid, typ, path, assisted, verification, note, rating, evidence=None, display=True, decided_by="rule"):
         ev = evidence or c
         entries.append(dict(key=f"{c['short']}:{pid}:{typ}", n=c["n"], date=c["date"], commit=c["full"], short=c["short"],
@@ -203,10 +209,10 @@ def classify(repo, decisions):
         taken = set()
         problem_files = [(s, p) for s, p, _ in c["files"] if s in "AM" and file_pid(p)]
         if not mentions and VERB.search(c["message"]) and problem_files:
-            d = decided(c, None)
-            if d:
+            ds = decided_all(c, None)
+            for d in ds:
                 apply_decision(c, d, record, unverified, ignored, by_short, taken)
-            else:
+            if not ds:
                 queue.append(dict(commit=c["short"], date=c["date"], message=c["message"], problem=None,
                                   reason="message has a verb but no problem ID", files=[p for _, p in problem_files]))
         for pid, verb in mentions:

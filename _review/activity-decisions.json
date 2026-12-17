@@ -1,35 +1,203 @@
 [
-  {"commit": "97146b0", "problem": "791A", "action": "record", "type": "solved", "evidence_commit": "5a0ac90", "file": "791A.Bear.cpp",
-   "reason": "791A.Bear.cpp was added at 08:23 the same day in 5a0ac90 and passes all 3 Codeforces samples (approved by Zain)"},
-  {"commit": "80a98d6", "problem": "791A", "action": "ignore", "reason": "duplicate of the 97146b0 message"},
-  {"commit": "f054573", "problem": "282A", "action": "ignore", "reason": "282A redo excluded: the commit doesn't touch the 282A file"},
-  {"commit": "32a4f24", "problem": "734A", "action": "record", "type": "solved", "file": "CF Questions/734_A_D_and_A.cpp",
-   "reason": "no verb in the message; confirmed as solved by Zain"},
-  {"commit": "9eaa567", "problem": null, "problem_id": "2275B", "action": "record", "type": "upsolved", "file": "CF Questions/2275_B_Did_Not_Print.cpp",
-   "note": "stacks + sort", "reason": "Div. 3 B; ID from the filename, title confirmed by the Codeforces API; independent upsolve"},
-  {"commit": "b166236", "problem": null, "problem_id": "2275A", "action": "record", "type": "solved", "file": "CF Questions/2275_A_Wifi_Search.cpp",
-   "note": "own solution", "reason": "Div. 3 A; message says redo but there is no earlier solve; classified as solved by Zain"},
-  {"commit": "f838cfe", "problem": null, "problem_id": "2275B", "action": "record", "type": "redo", "file": "CF Questions/2275_B_Again.cpp",
-   "note": "from scratch (stack + sort)", "reason": "file-backed redo of 2275B"},
-  {"commit": "3b6265f", "problem": "158A", "action": "ignore", "reason": "158A redo has no file change"},
-  {"commit": "fc05024", "problem": "1399A", "action": "ignore", "reason": "unsupported '+ 1399A' fragment"},
-  {"commit": "3b330f6", "problem": "112A", "action": "ignore", "reason": "unsupported '+ 112A' fragment"},
-  {"commit": "8d55472", "problem": "236A", "action": "ignore", "reason": "redo excluded: 236A file not touched"},
-  {"commit": "8d55472", "problem": "160A", "action": "ignore", "reason": "redo excluded: 160A file not touched"},
-  {"commit": "c648c10", "problem": "1791D", "action": "record", "type": "attempted", "assisted": true, "file": "CF Questions/1791_D_Distinct_Split.cpp",
-   "reason": "message says assisted; an attempt, not a solve"},
-  {"commit": "58dc2ab", "problem": "1791D", "action": "record", "type": "practice", "verification": "message", "file": null,
-   "note": "logged in the commit message only", "reason": "practice redo, message-only and labelled unverified (approved by Zain)"},
-  {"commit": "58dc2ab", "problem": "474B", "action": "unverified", "type": "solved",
-   "reason": "no 474B file anywhere in the repository history; kept internal only"},
-  {"commit": "fc05024", "problem": "263A", "action": "milestone", "title": "First 2D grid problem"},
-  {"commit": "3b330f6", "problem": "4C", "action": "milestone", "title": "First 1300-rated problem"},
-  {"commit": "c2974d7", "problem": "433B", "action": "record", "type": "solved", "assisted": true, "file": "CF Questions/433_B_Kuriyama_Mirai_Stones",
-   "reason": "file added without a .cpp extension, so the rule missed it; first solve was assisted (confirmed by Zain, 2026-11-24)"},
-  {"commit": "7523112", "problem": "433B", "action": "record", "type": "redo", "file": "CF Questions/433_B_Kuriyama_Mirai_Stones.cpp",
-   "reason": "rename to .cpp plus the redo note; redo was independent (confirmed by Zain, 2026-11-24)"},
-  {"commit": "4dd24c0", "problem": "492B", "action": "record", "type": "solved", "assisted": true, "file": "CF Questions/492B_Vanya_And_Lanterns",
-   "reason": "file added without a .cpp extension, so the rule missed it; assisted solve (confirmed by Zain, 2026-11-24)"},
-  {"commit": "d7d7d70", "problem": "2188B", "action": "record", "type": "solved", "file": "CF Questions/2188_B_Seats",
-   "reason": "file has no .cpp extension, so the rule missed it; solved independently (confirmed by Zain, 2026-11-24)"}
+  {
+    "commit": "97146b0",
+    "problem": "791A",
+    "action": "record",
+    "type": "solved",
+    "evidence_commit": "5a0ac90",
+    "file": "791A.Bear.cpp",
+    "reason": "791A.Bear.cpp was added at 08:23 the same day in 5a0ac90 and passes all 3 Codeforces samples (approved by Zain)"
+  },
+  {
+    "commit": "80a98d6",
+    "problem": "791A",
+    "action": "ignore",
+    "reason": "duplicate of the 97146b0 message"
+  },
+  {
+    "commit": "f054573",
+    "problem": "282A",
+    "action": "ignore",
+    "reason": "282A redo excluded: the commit doesn't touch the 282A file"
+  },
+  {
+    "commit": "32a4f24",
+    "problem": "734A",
+    "action": "record",
+    "type": "solved",
+    "file": "CF Questions/734_A_D_and_A.cpp",
+    "reason": "no verb in the message; confirmed as solved by Zain"
+  },
+  {
+    "commit": "9eaa567",
+    "problem": null,
+    "problem_id": "2275B",
+    "action": "record",
+    "type": "upsolved",
+    "file": "CF Questions/2275_B_Did_Not_Print.cpp",
+    "note": "stacks + sort",
+    "reason": "Div. 3 B; ID from the filename, title confirmed by the Codeforces API; independent upsolve"
+  },
+  {
+    "commit": "b166236",
+    "problem": null,
+    "problem_id": "2275A",
+    "action": "record",
+    "type": "solved",
+    "file": "CF Questions/2275_A_Wifi_Search.cpp",
+    "note": "own solution",
+    "reason": "Div. 3 A; message says redo but there is no earlier solve; classified as solved by Zain"
+  },
+  {
+    "commit": "f838cfe",
+    "problem": null,
+    "problem_id": "2275B",
+    "action": "record",
+    "type": "redo",
+    "file": "CF Questions/2275_B_Again.cpp",
+    "note": "from scratch (stack + sort)",
+    "reason": "file-backed redo of 2275B"
+  },
+  {
+    "commit": "3b6265f",
+    "problem": "158A",
+    "action": "ignore",
+    "reason": "158A redo has no file change"
+  },
+  {
+    "commit": "fc05024",
+    "problem": "1399A",
+    "action": "ignore",
+    "reason": "unsupported '+ 1399A' fragment"
+  },
+  {
+    "commit": "3b330f6",
+    "problem": "112A",
+    "action": "ignore",
+    "reason": "unsupported '+ 112A' fragment"
+  },
+  {
+    "commit": "8d55472",
+    "problem": "236A",
+    "action": "ignore",
+    "reason": "redo excluded: 236A file not touched"
+  },
+  {
+    "commit": "8d55472",
+    "problem": "160A",
+    "action": "ignore",
+    "reason": "redo excluded: 160A file not touched"
+  },
+  {
+    "commit": "c648c10",
+    "problem": "1791D",
+    "action": "record",
+    "type": "attempted",
+    "assisted": true,
+    "file": "CF Questions/1791_D_Distinct_Split.cpp",
+    "reason": "message says assisted; an attempt, not a solve"
+  },
+  {
+    "commit": "58dc2ab",
+    "problem": "1791D",
+    "action": "record",
+    "type": "practice",
+    "verification": "message",
+    "file": null,
+    "note": "logged in the commit message only",
+    "reason": "practice redo, message-only and labelled unverified (approved by Zain)"
+  },
+  {
+    "commit": "58dc2ab",
+    "problem": "474B",
+    "action": "unverified",
+    "type": "solved",
+    "reason": "no 474B file anywhere in the repository history; kept internal only"
+  },
+  {
+    "commit": "fc05024",
+    "problem": "263A",
+    "action": "milestone",
+    "title": "First 2D grid problem"
+  },
+  {
+    "commit": "3b330f6",
+    "problem": "4C",
+    "action": "milestone",
+    "title": "First 1300-rated problem"
+  },
+  {
+    "commit": "cedf0af",
+    "problem": "433B",
+    "action": "record",
+    "type": "solved",
+    "assisted": true,
+    "file": "CF Questions/433_B_Kuriyama_Mirai_Stones",
+    "reason": "re-pinned from c2974d7 after the solutions history was rewritten (same problem, date and message); first solve was assisted (confirmed by Zain, 2026-11-22)"
+  },
+  {
+    "commit": "005ab00",
+    "problem": "433B",
+    "action": "record",
+    "type": "redo",
+    "file": "CF Questions/433_B_Kuriyama_Mirai_Stones.cpp",
+    "reason": "re-pinned from 7523112 after the history rewrite; the commit only renames the file to .cpp, which the rule does not count as a solution change; redo was independent, 13 min, prefix sums (confirmed by Zain, 2026-11-24)"
+  },
+  {
+    "commit": "2869e35",
+    "problem": "492B",
+    "action": "record",
+    "type": "solved",
+    "assisted": true,
+    "file": "CF Questions/492B_Vanya_And_Lanterns",
+    "reason": "re-pinned from 4dd24c0 after the history rewrite (same problem, date and message); assisted solve (confirmed by Zain, 2026-11-22)"
+  },
+  {
+    "commit": "c97a95c",
+    "problem": "2188B",
+    "action": "record",
+    "type": "solved",
+    "file": "CF Questions/2188_B_Seats",
+    "reason": "re-pinned from d7d7d70 after the history rewrite (same problem, date and message); solved independently in 12 min (confirmed by Zain, 2026-11-24)"
+  },
+  {
+    "commit": "fe08f32",
+    "problem": "1374C",
+    "action": "record",
+    "type": "solved",
+    "assisted": true,
+    "file": "CF Questions/1374_C_Move_Brackets.cpp",
+    "note": "greedy",
+    "reason": "message names the problem but no verb; solved with help, which led to the negative-balance observation (confirmed by Zain, 2026-12-08)"
+  },
+  {
+    "commit": "fe08f32",
+    "problem": "1366A",
+    "action": "record",
+    "type": "solved",
+    "assisted": true,
+    "file": "CF Questions/1366_A_Shovels_And_Swords.cpp",
+    "note": "binary search on the answer",
+    "reason": "message names the problem but no verb; binary search on the answer was Zain's own, the brute-force big-O was looked up (confirmed by Zain, 2026-12-08)"
+  },
+  {
+    "commit": "2ec6903",
+    "problem": null,
+    "problem_id": "1360C",
+    "action": "record",
+    "type": "solved",
+    "file": "CF Questions/1360_C_Similar_Pairs.cpp",
+    "note": "greedy parity",
+    "reason": "'Add recent C++ solutions' names no problem; ID from the filename; solved independently (confirmed by Zain, 2026-12-16)"
+  },
+  {
+    "commit": "2ec6903",
+    "problem": null,
+    "problem_id": "1520B",
+    "action": "record",
+    "type": "solved",
+    "file": "CF Questions/1520_B_Ordinary_Numbers.cpp",
+    "note": "constructive enumeration",
+    "reason": "'Add recent C++ solutions' names no problem; ID from the filename; solved independently (confirmed by Zain, 2026-12-16)"
+  }
 ]
